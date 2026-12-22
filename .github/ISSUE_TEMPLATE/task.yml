@@ -1,0 +1,19 @@
+name: Task
+description: Settings, Documentation, Refactoring
+labels: ["type:chore"]
+body:
+  - type: textarea
+    id: tasks
+    attributes:
+      label: TODO
+      description: Checklist
+      placeholder: "- [ ] Add migrations job in CI"
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Completion conditions
+      description: What needs to be verified in order to close this issue?
+    validations:
+      required: true
